@@ -12,15 +12,15 @@
  ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/Documentation/Zenhub%20screenshots/iteration%204.png?raw=true)
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/Documentation/Zenhub%20screenshots/iteration%205.png?raw=true)
 
-Created a ZenHub Tool Account.
- 1.Created a board with 5 iterations 
-    -In the first iteration 
- 2.listed 5 tasks 
- 3.Took the screenshots of the analytics graph.
-
+Created a ZenHub Tool Account.<br/>
+ 1.Created a board with 5 iterations <br/>
+    -created 5 milestones ase iteation2,ase iteration 7,increment 8,iteration 4,iteration 5.<br/>
+    -Each issue has been linked to different milestone and each issues has been assigned a label ,estimation,
+ 2.listed 5 tasks <br/>
+ 3.Took the screenshots of the analytics graph.<br/>
 ### Wiki
     Created a wiki page for lab assignment name Lab 1 through GitHub. 
 ### RepositoryName
-    Created a repository name CS5551_Archana_labassignments" in remote GitHub and Cloned it to local machine.
+    Created a repository name CS5551_Archana_labassignments" in remote GitHub and Cloned it to local machine.<br/>
     Created Source and Documentation directories in the  local github and attached the screenshots of class diagram and 
     analytics graph under documentation directory in the local windows GitHub and synced it to remote GitHub.
