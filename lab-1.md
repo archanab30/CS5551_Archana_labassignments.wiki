@@ -15,12 +15,12 @@
 Created a ZenHub Tool Account.<br/>
  1.Created a board with 5 iterations <br/>
     -created 5 milestones ase iteation2,ase iteration 7,increment 8,iteration 4,iteration 5.<br/>
-    -Each issue has been linked to different milestone and each issues has been assigned a label ,estimation,
- 2.listed 5 tasks <br/>
+    -Each issue has been linked to different milestone and each issues has been assigned a label ,estimation.
+ 2.listed 5 tasks and it has given a time schedule to solve the issue. <br/>
  3.Took the screenshots of the analytics graph.<br/>
 ### Wiki
-    Created a wiki page for lab assignment name Lab 1 through GitHub. 
+    Create a wiki page for lab assigment through GitHub and named it as "lab 1". 
 ### RepositoryName
-    Created a repository name CS5551_Archana_labassignments" in remote GitHub and Cloned it to local machine.<br/>
+    Created a repository name CS5551_Archana_labassignments" in remote GitHub and Cloned it to local machine.
     Created Source and Documentation directories in the  local github and attached the screenshots of class diagram and 
     analytics graph under documentation directory in the local windows GitHub and synced it to remote GitHub.
