@@ -15,7 +15,7 @@
 Created a ZenHub Tool Account.<br/>
  1.Created a board with 5 iterations <br/>
     -created 5 milestones ase iteation2,ase iteration 7,increment 8,iteration 4,iteration 5.<br/>
-    -Each issue has been linked to different milestone and each issues has been assigned a label ,estimation.
+    -Each issue has been linked to different milestone and each issues has been assigned a label ,estimation.<br/>
  2.listed 5 tasks and it has given a time schedule to solve the issue. <br/>
  3.Took the screenshots of the analytics graph using Zenhub by burndown chart and got the reports of the issues.<br/>
 ### Wiki
