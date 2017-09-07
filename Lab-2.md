@@ -16,7 +16,7 @@
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab2/Documentation/sign%20up.png?raw=true)
 ### Signup Form
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab2/Documentation/sign%20up%20form.png?raw=true)
-###Signup Validations
+### Signup Validations
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab2/Documentation/Validations%20login.png?raw=true)
 ### Home Webapplication 
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab2/Documentation/Traffic.png?raw=true)
@@ -33,4 +33,4 @@
 ### Jslint
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab2/Documentation/Jslint.png?raw=true)
 ### JslintCode Quality
-![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab2/Documentation/Jslint%20comments.png?raw=true)
+![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab2/Documentation/Jslint%20qualitycheck.png?raw=true)
