@@ -15,7 +15,7 @@
 ### Signup Webapplication
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab2/Documentation/sign%20up.png?raw=true)
 ### Signup Form
-https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab2/Documentation/sign%20up%20form.png?raw=true
+![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab2/Documentation/sign%20up%20form.png?raw=true)
 ###Signup Validations
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab2/Documentation/Validations%20login.png?raw=true)
 ### Home Webapplication 
