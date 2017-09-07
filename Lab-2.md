@@ -30,3 +30,7 @@
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab2/Documentation/Get%20traffic.png?raw=true)
 ### Main Page
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab2/Documentation/mainpage.png?raw=true)
+### Jslint
+![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab2/Documentation/Jslint.png?raw=true)
+### JslintCode Quality
+![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab2/Documentation/Jslint%20comments.png?raw=true)
