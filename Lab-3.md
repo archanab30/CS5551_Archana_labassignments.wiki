@@ -16,6 +16,8 @@
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab3/Documentation/Mashup.png?raw=true)
 ### Mashup 
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab3/Documentation/Mashup%20keyword.png?raw=true)
+### API keys
+![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab3/Documentation/api%20keys.png?raw=true)
 ### Jslint Code Quality
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab3/Documentation/Jslint%20(1).png?raw=true)
 ### Jslint Code Quality Comments
