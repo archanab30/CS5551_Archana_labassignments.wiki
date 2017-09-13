@@ -1,5 +1,3 @@
-### Loginwireframe
-![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab3/Documentation/login%20Wireframe.png?raw=true)
 ### Login with google Wireframe
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab3/Documentation/Login%20Wireframe%20(2).png?raw=true)
 ### Mashup Wireframe
