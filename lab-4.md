@@ -18,3 +18,5 @@
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab4/Documentation/TextSpeech.PNG?raw=true)
 ### Text -> Speech voice
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab4/Documentation/voice.png?raw=true)
+### Google O-Auth Key 
+![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab4/Documentation/Google%20G_SIGN%20IN%20Key.png?raw=true)
