@@ -18,10 +18,10 @@ The register page has the first name and the last name and the mail id and the p
 The user has entered the details of the registration page.<br>
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab4/Documentation/Register2.PNG?raw=true)
 ### G-Sign in O-Auth<br>
-Here when we click on the G-sign in button the google takes it directly to the accounts signed into the device or else we can sign in using the new account.<br>
+The google sign in has been taking a lot of time in the emulator so i connected an android device and signed it it was easy to access so the screen shot is from the tablet i have used.<br>
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab4/Documentation/gmail.png?raw=true)
 ### G-Sign in <br>
-The google sign in has been taking a lot of time in the emulator so i connected an android device and signed it it was easy to access so the screen shot is from the tablet i have used.<br>
+Here when we click on the G-sign in button the google takes it directly to the accounts signed into the device or else we can sign in using the new account and the google mail id is being retrieved from google and it automatically displays on the user name in the login page and when the user sign in with the gmail password the application is logged in.<br>
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab4/Documentation/Gsignin.PNG?raw=true)
 ### Text to Speech<br>
 The main page consists of the text to speech functioning , when the text is being enter and the convert button is click it speaks the entire text in the form of the voice , here the text is the input and the voice is the output, and we also see a sign out button when we click on that sign out button the application directs to the login page.<br>
