@@ -1,9 +1,9 @@
 ### Objective<br>
-#### Using Node js and Express Framework, the tasks are achieved.<br>
+Using Node js and Express Framework, the tasks are achieved.<br>
 
 ### Question:<br>
  1. Create a Private REST service that is Mashup of at least two public REST services suitable for your project. Choose one from "Knowledge Services" category and one from "Useful Web Services" Category from the page -https://docs.google.com/spreadsheets/d/1TmwAYdLE7tEHExg4UqhZ33HIc-D_quisqUslwdD4kCU/edit?ts=599da587#gid=1973386343Explain how the web service would be useful for your project in the wiki page.<br>
-<br>2. Use this private web service in your web/mobile/hybrid application.<br>
+2. Use this private web service in your web/mobile/hybrid application.<br>
 3. Try to use a different web service and create some good use case.<br>
 4. Application should have good UI/UX.  <br>
 
