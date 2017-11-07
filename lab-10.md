@@ -4,18 +4,21 @@
 
 ### Answer
 **`1)Created a rest application using google custom search api and deployed it on the smart watch emulator.`**
-
-<br>**`Searching a key word`**<br>
+<br>
+<br>**Searching a key word**<br>
+<br>
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab10/Documentation/search%20a%20keyword.png?raw=true)
 <br>
-<br>**`Input a key word`**<br>
+<br>**Input a key word**<br>
+<br>
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab10/Documentation/Input%20a%20keyword.png?raw=true)
-
-<br>**`Output of the Search keyword`**<br>
+<br>
+<br>**Output of the Search keyword**<br>
+<br>
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab10/Documentation/google%20knowledge%20output.png?raw=true)
 
 **2)Deployed a NodeJS mashup application on the heroku platform.**
-**`link: https://aselab10.herokuapp.com/`**
+**`link:https://aselab10.herokuapp.com/`**
 
 ![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab10/Documentation/cmd%20deploy%201.png?raw=true)
 
