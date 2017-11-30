@@ -3,19 +3,17 @@
 **2)Create a NodeJS mash up application and deploy on any of the available public cloud platforms like Heroku, AWS, Google Cloud Platform or Microsoft Azure also share the link in the wiki page.**
 
 ### Answer
-**`1)Created a rest application using google custom search api and deployed it on the smart watch emulator.`**
+**`1)Created a rest application using Nutritionix API and deployed it on the smart watch emulator.`**
 <br>
-<br>**Searching a key word**<br>
+<br>**Searching a key word to get nutrition value of the food**<br>
+
+![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab10/Documentation/Input%20wear.PNG)
 <br>
-![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab10/Documentation/search%20a%20keyword.png?raw=true)
+![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab10/Documentation/output%20wear.PNG)
+
+![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab10/Documentation/output%20wear%201.PNG)
 <br>
-<br>**Input a key word**<br>
-<br>
-![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab10/Documentation/Input%20a%20keyword.png?raw=true)
-<br>
-<br>**Output of the Search keyword**<br>
-<br>
-![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab10/Documentation/google%20knowledge%20output.png?raw=true)
+![](https://github.com/ArchanaBasani/CS5551_Archana_labassignments/blob/master/lab10/Documentation/output%20wear%203.PNG)
 
 **2)Deployed a NodeJS mashup application on the heroku platform.**
 **`link:https://aselab10.herokuapp.com/`**
